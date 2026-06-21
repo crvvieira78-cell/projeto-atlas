@@ -1,0 +1,18 @@
+# Ambiente Local
+09 - Ambiente Local/
+
+# Node
+node_modules/
+
+# Build
+dist/
+
+# PHP
+vendor/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
